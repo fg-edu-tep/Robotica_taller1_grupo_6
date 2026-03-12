@@ -1,0 +1,278 @@
+[0.009s] Invoking command in '/home/felipe/Documents/Robotica/Taller_1/ros2_ws/build/lab1_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_py_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/felipe/Documents/Robotica/Taller_1/ros2_ws/src/lab1_msgs -DCMAKE_INSTALL_PREFIX=/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs
+[0.056s] -- The C compiler identification is GNU 13.3.0
+[0.102s] -- The CXX compiler identification is GNU 13.3.0
+[0.120s] -- Detecting C compiler ABI info
+[0.204s] -- Detecting C compiler ABI info - done
+[0.212s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.212s] -- Detecting C compile features
+[0.212s] -- Detecting C compile features - done
+[0.221s] -- Detecting CXX compiler ABI info
+[0.314s] -- Detecting CXX compiler ABI info - done
+[0.320s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.320s] -- Detecting CXX compile features
+[0.321s] -- Detecting CXX compile features - done
+[0.323s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.436s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.518s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.521s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.555s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.583s] -- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.585s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.082s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[1.431s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.928s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.930s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[2.044s] -- Found PythonExtra: /usr/bin/python3  
+[2.369s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[2.410s] -- Configuring done (2.4s)
+[2.441s] -- Generating done (0.0s)
+[2.449s] -- Build files have been written to: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/build/lab1_msgs
+[2.464s] Invoked command in '/home/felipe/Documents/Robotica/Taller_1/ros2_ws/build/lab1_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_py_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/felipe/Documents/Robotica/Taller_1/ros2_ws/src/lab1_msgs -DCMAKE_INSTALL_PREFIX=/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs
+[2.465s] Invoking command in '/home/felipe/Documents/Robotica/Taller_1/ros2_ws/build/lab1_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_py_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/felipe/Documents/Robotica/Taller_1/ros2_ws/build/lab1_msgs -- -j16 -l16
+[2.513s] [  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[2.519s] [  2%] Built target ament_cmake_python_copy_lab1_msgs
+[2.637s] [  2%] Built target lab1_msgs__rosidl_generator_type_description
+[2.645s] [  4%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.651s] running egg_info
+[2.652s] creating lab1_msgs.egg-info
+[2.653s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.664s] writing lab1_msgs.egg-info/PKG-INFO
+[2.665s] writing dependency_links to lab1_msgs.egg-info/dependency_links.txt
+[2.665s] writing top-level names to lab1_msgs.egg-info/top_level.txt
+[2.665s] writing manifest file 'lab1_msgs.egg-info/SOURCES.txt'
+[2.704s] reading manifest file 'lab1_msgs.egg-info/SOURCES.txt'
+[2.705s] writing manifest file 'lab1_msgs.egg-info/SOURCES.txt'
+[2.725s] [  6%] Built target ament_cmake_python_build_lab1_msgs_egg
+[2.830s] [  6%] Built target lab1_msgs__cpp
+[2.856s] [ 13%] [32mBuilding C object CMakeFiles/lab1_msgs__rosidl_generator_c.dir/rosidl_generator_c/lab1_msgs/msg/detail/robot_action__functions.c.o[0m
+[2.857s] [ 15%] [32mBuilding C object CMakeFiles/lab1_msgs__rosidl_generator_c.dir/rosidl_generator_c/lab1_msgs/srv/detail/play_recording__functions.c.o[0m
+[2.857s] [ 15%] [32mBuilding C object CMakeFiles/lab1_msgs__rosidl_generator_c.dir/rosidl_generator_c/lab1_msgs/srv/detail/play_recording__type_support.c.o[0m
+[2.857s] [ 13%] [32mBuilding C object CMakeFiles/lab1_msgs__rosidl_generator_c.dir/rosidl_generator_c/lab1_msgs/srv/detail/play_recording__description.c.o[0m
+[2.857s] [ 18%] [32mBuilding C object CMakeFiles/lab1_msgs__rosidl_generator_c.dir/rosidl_generator_c/lab1_msgs/msg/detail/robot_action__type_support.c.o[0m
+[2.858s] [ 20%] [32mBuilding C object CMakeFiles/lab1_msgs__rosidl_generator_c.dir/rosidl_generator_c/lab1_msgs/msg/detail/robot_action__description.c.o[0m
+[2.908s] [ 22%] [32m[1mLinking C shared library liblab1_msgs__rosidl_generator_c.so[0m
+[2.938s] [ 22%] Built target lab1_msgs__rosidl_generator_c
+[2.946s] [ 36%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[2.946s] [ 36%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.946s] [ 36%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[2.946s] [ 36%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[2.946s] [ 36%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[2.946s] [ 36%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[3.106s] [ 40%] [32mBuilding CXX object CMakeFiles/lab1_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lab1_msgs/msg/robot_action__type_support.cpp.o[0m
+[3.106s] [ 40%] [32mBuilding CXX object CMakeFiles/lab1_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lab1_msgs/msg/robot_action__type_support.cpp.o[0m
+[3.107s] [ 43%] [32mBuilding CXX object CMakeFiles/lab1_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lab1_msgs/srv/play_recording__type_support.cpp.o[0m
+[3.107s] [ 45%] [32mBuilding CXX object CMakeFiles/lab1_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lab1_msgs/srv/play_recording__type_support.cpp.o[0m
+[3.120s] [ 50%] [32mBuilding CXX object CMakeFiles/lab1_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lab1_msgs/msg/detail/robot_action__type_support.cpp.o[0m
+[3.120s] [ 50%] [32mBuilding CXX object CMakeFiles/lab1_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lab1_msgs/srv/detail/play_recording__type_support.cpp.o[0m
+[3.129s] [ 54%] [32mBuilding C object CMakeFiles/lab1_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lab1_msgs/msg/detail/robot_action__type_support.c.o[0m
+[3.129s] [ 54%] [32mBuilding C object CMakeFiles/lab1_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lab1_msgs/srv/detail/play_recording__type_support.c.o[0m
+[3.148s] [ 56%] [32m[1mLinking CXX shared library liblab1_msgs__rosidl_typesupport_c.so[0m
+[3.164s] [ 61%] [32mBuilding CXX object CMakeFiles/lab1_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lab1_msgs/msg/detail/robot_action__type_support_c.cpp.o[0m
+[3.164s] [ 61%] [32mBuilding CXX object CMakeFiles/lab1_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lab1_msgs/msg/detail/dds_fastrtps/robot_action__type_support.cpp.o[0m
+[3.164s] [ 63%] [32mBuilding CXX object CMakeFiles/lab1_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lab1_msgs/srv/detail/dds_fastrtps/play_recording__type_support.cpp.o[0m
+[3.164s] [ 65%] [32mBuilding CXX object CMakeFiles/lab1_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lab1_msgs/srv/detail/play_recording__type_support_c.cpp.o[0m
+[3.172s] [ 68%] [32m[1mLinking C shared library liblab1_msgs__rosidl_typesupport_introspection_c.so[0m
+[3.181s] [ 68%] Built target lab1_msgs__rosidl_typesupport_c
+[3.201s] [ 68%] Built target lab1_msgs__rosidl_typesupport_introspection_c
+[3.375s] [ 70%] [32m[1mLinking CXX shared library liblab1_msgs__rosidl_typesupport_cpp.so[0m
+[3.410s] [ 72%] [32m[1mLinking CXX shared library liblab1_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[3.436s] [ 72%] Built target lab1_msgs__rosidl_typesupport_cpp
+[3.481s] [ 72%] Built target lab1_msgs__rosidl_typesupport_introspection_cpp
+[3.498s] [ 75%] [32m[1mLinking CXX shared library liblab1_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[3.558s] [ 75%] Built target lab1_msgs__rosidl_typesupport_fastrtps_c
+[3.598s] [ 77%] [32m[1mLinking CXX shared library liblab1_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[3.651s] [ 77%] Built target lab1_msgs__rosidl_typesupport_fastrtps_cpp
+[3.668s] [ 77%] Built target lab1_msgs
+[3.684s] [ 79%] [34m[1mGenerating Python code for ROS interfaces[0m
+[3.911s] [ 79%] Built target lab1_msgs__py
+[3.928s] [ 84%] [32mBuilding C object CMakeFiles/lab1_msgs__rosidl_generator_py.dir/rosidl_generator_py/lab1_msgs/srv/_play_recording_s.c.o[0m
+[3.928s] [ 84%] [32mBuilding C object CMakeFiles/lab1_msgs__rosidl_generator_py.dir/rosidl_generator_py/lab1_msgs/msg/_robot_action_s.c.o[0m
+[4.033s] [ 86%] [32m[1mLinking C shared library liblab1_msgs__rosidl_generator_py.so[0m
+[4.067s] [ 86%] Built target lab1_msgs__rosidl_generator_py
+[4.083s] [ 93%] [32mBuilding C object CMakeFiles/lab1_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/lab1_msgs/_lab1_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[4.083s] [ 93%] [32mBuilding C object CMakeFiles/lab1_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/lab1_msgs/_lab1_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[4.083s] [ 93%] [32mBuilding C object CMakeFiles/lab1_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/lab1_msgs/_lab1_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[4.156s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/lab1_msgs/lab1_msgs_s__rosidl_typesupport_c.so[0m
+[4.156s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/lab1_msgs/lab1_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[4.158s] [100%] [32m[1mLinking C shared module rosidl_generator_py/lab1_msgs/lab1_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[4.180s] [100%] Built target lab1_msgs_s__rosidl_typesupport_introspection_c
+[4.180s] [100%] Built target lab1_msgs_s__rosidl_typesupport_c
+[4.180s] [100%] Built target lab1_msgs_s__rosidl_typesupport_fastrtps_c
+[4.190s] Invoked command in '/home/felipe/Documents/Robotica/Taller_1/ros2_ws/build/lab1_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_py_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/felipe/Documents/Robotica/Taller_1/ros2_ws/build/lab1_msgs -- -j16 -l16
+[4.198s] Invoking command in '/home/felipe/Documents/Robotica/Taller_1/ros2_ws/build/lab1_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_py_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/felipe/Documents/Robotica/Taller_1/ros2_ws/build/lab1_msgs
+[4.203s] -- Install configuration: ""
+[4.203s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/ament_index/resource_index/rosidl_interfaces/lab1_msgs
+[4.204s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/msg/RobotAction.json
+[4.204s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/srv/PlayRecording.json
+[4.204s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs
+[4.204s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv
+[4.204s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/play_recording.h
+[4.204s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail
+[4.204s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail/play_recording__type_support.h
+[4.205s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail/play_recording__struct.h
+[4.205s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail/play_recording__functions.c
+[4.205s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail/play_recording__type_support.c
+[4.205s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail/play_recording__description.c
+[4.205s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail/play_recording__functions.h
+[4.205s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg
+[4.205s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/rosidl_generator_c__visibility_control.h
+[4.205s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail
+[4.205s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail/robot_action__description.c
+[4.205s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail/robot_action__type_support.c
+[4.205s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail/robot_action__functions.h
+[4.205s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail/robot_action__functions.c
+[4.205s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail/robot_action__type_support.h
+[4.206s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail/robot_action__struct.h
+[4.206s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/robot_action.h
+[4.206s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/environment/library_path.sh
+[4.206s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/environment/library_path.dsv
+[4.206s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/liblab1_msgs__rosidl_generator_c.so
+[4.206s] -- Set non-toolchain portion of runtime path of "/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/liblab1_msgs__rosidl_generator_c.so" to ""
+[4.206s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs
+[4.206s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv
+[4.207s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail
+[4.207s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail/play_recording__rosidl_typesupport_fastrtps_c.h
+[4.207s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg
+[4.207s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail
+[4.207s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail/robot_action__rosidl_typesupport_fastrtps_c.h
+[4.207s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[4.207s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/liblab1_msgs__rosidl_typesupport_fastrtps_c.so
+[4.207s] -- Set non-toolchain portion of runtime path of "/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/liblab1_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[4.207s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs
+[4.207s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv
+[4.207s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail
+[4.207s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail/play_recording__type_support.c
+[4.207s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail/play_recording__rosidl_typesupport_introspection_c.h
+[4.208s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg
+[4.208s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[4.208s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail
+[4.208s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail/robot_action__type_support.c
+[4.208s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail/robot_action__rosidl_typesupport_introspection_c.h
+[4.208s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/liblab1_msgs__rosidl_typesupport_introspection_c.so
+[4.208s] -- Set non-toolchain portion of runtime path of "/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/liblab1_msgs__rosidl_typesupport_introspection_c.so" to ""
+[4.208s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/liblab1_msgs__rosidl_typesupport_c.so
+[4.208s] -- Set non-toolchain portion of runtime path of "/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/liblab1_msgs__rosidl_typesupport_c.so" to ""
+[4.208s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs
+[4.208s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv
+[4.208s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail
+[4.208s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail/play_recording__struct.hpp
+[4.208s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail/play_recording__traits.hpp
+[4.209s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail/play_recording__builder.hpp
+[4.209s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail/play_recording__type_support.hpp
+[4.209s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/play_recording.hpp
+[4.209s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg
+[4.209s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/robot_action.hpp
+[4.209s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[4.209s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail
+[4.209s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail/robot_action__builder.hpp
+[4.209s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail/robot_action__struct.hpp
+[4.210s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail/robot_action__type_support.hpp
+[4.211s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail/robot_action__traits.hpp
+[4.211s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs
+[4.211s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv
+[4.211s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail
+[4.211s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail/play_recording__rosidl_typesupport_fastrtps_cpp.hpp
+[4.211s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail/dds_fastrtps
+[4.212s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg
+[4.212s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail
+[4.212s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail/robot_action__rosidl_typesupport_fastrtps_cpp.hpp
+[4.212s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail/dds_fastrtps
+[4.212s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[4.212s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/liblab1_msgs__rosidl_typesupport_fastrtps_cpp.so
+[4.212s] -- Set non-toolchain portion of runtime path of "/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/liblab1_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[4.212s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs
+[4.212s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv
+[4.212s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail
+[4.212s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail/play_recording__type_support.cpp
+[4.212s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/srv/detail/play_recording__rosidl_typesupport_introspection_cpp.hpp
+[4.213s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg
+[4.213s] -- Up-to-date: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail
+[4.213s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail/robot_action__type_support.cpp
+[4.213s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/include/lab1_msgs/lab1_msgs/msg/detail/robot_action__rosidl_typesupport_introspection_cpp.hpp
+[4.213s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/liblab1_msgs__rosidl_typesupport_introspection_cpp.so
+[4.213s] -- Set non-toolchain portion of runtime path of "/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/liblab1_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[4.213s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/liblab1_msgs__rosidl_typesupport_cpp.so
+[4.214s] -- Set non-toolchain portion of runtime path of "/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/liblab1_msgs__rosidl_typesupport_cpp.so" to ""
+[4.214s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/environment/pythonpath.sh
+[4.214s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/environment/pythonpath.dsv
+[4.214s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs-0.0.0-py3.12.egg-info
+[4.214s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs-0.0.0-py3.12.egg-info/dependency_links.txt
+[4.214s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs-0.0.0-py3.12.egg-info/top_level.txt
+[4.214s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs-0.0.0-py3.12.egg-info/PKG-INFO
+[4.214s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs-0.0.0-py3.12.egg-info/SOURCES.txt
+[4.214s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs
+[4.214s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/lab1_msgs_s__rosidl_typesupport_c.so
+[4.214s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/_lab1_msgs_s.ep.rosidl_typesupport_c.c
+[4.215s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/srv
+[4.215s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/srv/_play_recording_s.c
+[4.215s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/srv/__init__.py
+[4.215s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/srv/_play_recording.py
+[4.215s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/msg
+[4.215s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/msg/_robot_action.py
+[4.215s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/msg/_robot_action_s.c
+[4.215s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/msg/__init__.py
+[4.215s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/__init__.py
+[4.215s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/lab1_msgs_s__rosidl_typesupport_introspection_c.so
+[4.215s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/_lab1_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[4.215s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/lab1_msgs_s__rosidl_typesupport_fastrtps_c.so
+[4.216s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/_lab1_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[4.241s] Listing '/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs'...
+[4.241s] Compiling '/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/__init__.py'...
+[4.241s] Listing '/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/msg'...
+[4.241s] Compiling '/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/msg/__init__.py'...
+[4.242s] Compiling '/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/msg/_robot_action.py'...
+[4.242s] Listing '/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/srv'...
+[4.242s] Compiling '/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/srv/__init__.py'...
+[4.242s] Compiling '/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/srv/_play_recording.py'...
+[4.245s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/lab1_msgs_s__rosidl_typesupport_fastrtps_c.so
+[4.245s] -- Set non-toolchain portion of runtime path of "/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/lab1_msgs_s__rosidl_typesupport_fastrtps_c.so" to ""
+[4.246s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/lab1_msgs_s__rosidl_typesupport_introspection_c.so
+[4.246s] -- Set non-toolchain portion of runtime path of "/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/lab1_msgs_s__rosidl_typesupport_introspection_c.so" to ""
+[4.246s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/lab1_msgs_s__rosidl_typesupport_c.so
+[4.247s] -- Set non-toolchain portion of runtime path of "/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages/lab1_msgs/lab1_msgs_s__rosidl_typesupport_c.so" to ""
+[4.247s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/liblab1_msgs__rosidl_generator_py.so
+[4.247s] -- Set non-toolchain portion of runtime path of "/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/liblab1_msgs__rosidl_generator_py.so" to ""
+[4.247s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/msg/RobotAction.idl
+[4.247s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/srv/PlayRecording.idl
+[4.247s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/msg/RobotAction.msg
+[4.248s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/srv/PlayRecording.srv
+[4.248s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/ament_index/resource_index/package_run_dependencies/lab1_msgs
+[4.248s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/ament_index/resource_index/parent_prefix_path/lab1_msgs
+[4.248s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/environment/ament_prefix_path.sh
+[4.248s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/environment/ament_prefix_path.dsv
+[4.248s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/environment/path.sh
+[4.248s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/environment/path.dsv
+[4.248s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/local_setup.bash
+[4.249s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/local_setup.sh
+[4.249s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/local_setup.zsh
+[4.249s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/local_setup.dsv
+[4.249s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/package.dsv
+[4.249s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/ament_index/resource_index/packages/lab1_msgs
+[4.249s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/export_lab1_msgs__rosidl_generator_cExport.cmake
+[4.249s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/export_lab1_msgs__rosidl_generator_cExport-noconfig.cmake
+[4.249s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/export_lab1_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[4.249s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/export_lab1_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[4.250s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/lab1_msgs__rosidl_typesupport_introspection_cExport.cmake
+[4.250s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/lab1_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[4.250s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/lab1_msgs__rosidl_typesupport_cExport.cmake
+[4.250s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/lab1_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[4.250s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/export_lab1_msgs__rosidl_generator_cppExport.cmake
+[4.250s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/export_lab1_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[4.250s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/export_lab1_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[4.250s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/lab1_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[4.250s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/lab1_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[4.251s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/lab1_msgs__rosidl_typesupport_cppExport.cmake
+[4.251s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/lab1_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[4.251s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/export_lab1_msgs__rosidl_generator_pyExport.cmake
+[4.251s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/export_lab1_msgs__rosidl_generator_pyExport-noconfig.cmake
+[4.251s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/rosidl_cmake-extras.cmake
+[4.251s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.251s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.251s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[4.251s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[4.252s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[4.252s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[4.252s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/lab1_msgsConfig.cmake
+[4.252s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/cmake/lab1_msgsConfig-version.cmake
+[4.252s] -- Installing: /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/share/lab1_msgs/package.xml
+[4.254s] Invoked command in '/home/felipe/Documents/Robotica/Taller_1/ros2_ws/build/lab1_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_py_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/felipe/Documents/Robotica/Taller_1/ros2_ws/build/lab1_msgs

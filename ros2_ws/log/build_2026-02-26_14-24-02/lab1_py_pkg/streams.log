@@ -1,0 +1,23 @@
+[0.822s] Invoking command in '/home/felipe/Documents/Robotica/Taller_1/ros2_ws/src/lab1_py_pkg': AMENT_PREFIX_PATH=/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/felipe/Documents/Robotica/Taller_1/ros2_ws/build/lab1_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_py_pkg/lib/python3.12/site-packages:/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lab1_py_pkg build --build-base /home/felipe/Documents/Robotica/Taller_1/ros2_ws/build/lab1_py_pkg/build install --record /home/felipe/Documents/Robotica/Taller_1/ros2_ws/build/lab1_py_pkg/install.log --single-version-externally-managed install_data
+[1.026s] running egg_info
+[1.044s] writing ../../build/lab1_py_pkg/lab1_py_pkg.egg-info/PKG-INFO
+[1.044s] writing dependency_links to ../../build/lab1_py_pkg/lab1_py_pkg.egg-info/dependency_links.txt
+[1.045s] writing entry points to ../../build/lab1_py_pkg/lab1_py_pkg.egg-info/entry_points.txt
+[1.045s] writing requirements to ../../build/lab1_py_pkg/lab1_py_pkg.egg-info/requires.txt
+[1.045s] writing top-level names to ../../build/lab1_py_pkg/lab1_py_pkg.egg-info/top_level.txt
+[1.085s] reading manifest file '../../build/lab1_py_pkg/lab1_py_pkg.egg-info/SOURCES.txt'
+[1.086s] writing manifest file '../../build/lab1_py_pkg/lab1_py_pkg.egg-info/SOURCES.txt'
+[1.086s] running build
+[1.086s] running build_py
+[1.087s] running install
+[1.093s] running install_lib
+[1.112s] running install_data
+[1.112s] running install_egg_info
+[1.131s] removing '/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_py_pkg/lib/python3.12/site-packages/lab1_py_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[1.132s] Copying ../../build/lab1_py_pkg/lab1_py_pkg.egg-info to /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_py_pkg/lib/python3.12/site-packages/lab1_py_pkg-0.0.0-py3.12.egg-info
+[1.133s] running install_scripts
+[1.265s] Installing turtle_bot_interface script to /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_py_pkg/lib/lab1_py_pkg
+[1.265s] Installing turtle_bot_player script to /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_py_pkg/lib/lab1_py_pkg
+[1.266s] Installing turtle_bot_teleop script to /home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_py_pkg/lib/lab1_py_pkg
+[1.266s] writing list of installed files to '/home/felipe/Documents/Robotica/Taller_1/ros2_ws/build/lab1_py_pkg/install.log'
+[1.323s] Invoked command in '/home/felipe/Documents/Robotica/Taller_1/ros2_ws/src/lab1_py_pkg' returned '0': AMENT_PREFIX_PATH=/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/felipe/Documents/Robotica/Taller_1/ros2_ws/build/lab1_py_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_py_pkg/lib/python3.12/site-packages:/home/felipe/Documents/Robotica/Taller_1/ros2_ws/install/lab1_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lab1_py_pkg build --build-base /home/felipe/Documents/Robotica/Taller_1/ros2_ws/build/lab1_py_pkg/build install --record /home/felipe/Documents/Robotica/Taller_1/ros2_ws/build/lab1_py_pkg/install.log --single-version-externally-managed install_data
